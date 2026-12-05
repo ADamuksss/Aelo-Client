@@ -15,7 +15,11 @@ Aelo Client is the rebrand of **Cloud Client**, my earlier project. It is curren
 
 Aelo Client is under active development and is not finished. Features and design may change.
 
-I don't currently have an official website. Once there is one, it will be linked here.
+I don't currently have an official website. Until there is one, you can follow Aelo Client here:
+
+- [TikTok](https://www.tiktok.com/@aeloclient)
+- [X (Twitter)](https://x.com/AeloClient)
+- [YouTube](https://www.youtube.com/@AeloClient)
 
 ## Disclaimer
 
